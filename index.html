@@ -297,6 +297,24 @@ select {
     font-size: 15px;
     background-color: white;
 }
+        @media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .home-text {
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .sleep-image {
+        width: 70%;
+    }
+}
     </style>
 </head>
 
@@ -352,13 +370,13 @@ select {
     <div class="feature-cards" id="dashboard">
 
         <a href="#calculator" class="feature moon-card">
-            <img src="images/moon.png" alt="moon">
+            <img src="moon.png" alt="moon">
             <h3>Sleep Calculator</h3>
             <p>Calculate your sleeping hours</p>
         </a>
 
         <a href="#planner" class="feature alarm-card">
-            <img src="images/alarm-clock.png" alt="Alarm">
+            <img src="alarm-clock.png" alt="Alarm">
             <h3>Bedtime Planner</h3>
             <p>Plan your ideal bedtime</p>
         </a>
