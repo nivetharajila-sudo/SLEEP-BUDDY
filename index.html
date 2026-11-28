@@ -4,209 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SleepBuddy</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    
-    <nav>
-        <div class="logo">
-   <img src="images/logo.png" alt="SleepBuddy Logo">
-    <h2>SleepBuddy</h2>
-</div>
-
-        <div>
-            <a href="#home">Home</a>
-            <a href="#calculator">Calculator</a>
-            <a href="#planner">Planner</a>
-            <a href="#tracker">Tracker</a>
-            <a href="#quality">Sleep Quality</a>
-        </div>
-    </nav>
-
-    
-    <header id="home">
-
-    <div class="home-text">
-
-        <h1>Better Sleep, Brighter Days 🌙</h1>
-
-        <h2>Welcome to SleepBuddy</h2>
-
-        <p>
-            Plan your sleep, track your sleeping hours
-            and build a healthy sleep routine.
-        </p>
-
-        <a href="#dashboard" class="start-button">
-    Get Started
-</a>
-
-    </div>
-
-    <img src="images/sleeping-girl.png"
-         alt="Sleeping girl"
-         class="sleep-image">
-
- </header>
-
-
-<div class="features">
-
-    <h2>Explore SleepBuddy</h2>
-
-    <div class="feature-cards" id="dashboard">
-
-        <a href="#calculator" class="feature moon-card">
-            <img src="images/moon.png" alt="moon">
-            <h3>Sleep Calculator</h3>
-            <p>Calculate your sleeping hours</p>
-        </a>
-
-        <a href="#planner" class="feature alarm-card">
-            <img src="images/alarm-clock.png" alt="Alarm">
-            <h3>Bedtime Planner</h3>
-            <p>Plan your ideal bedtime</p>
-        </a>
-
-        <a href="#tracker" class="feature tracker-card">
-            <span>📊</span>
-            <h3>Weekly Tracker</h3>
-            <p>Track your sleep progress</p>
-        </a>
-        <a href="#quality" class="feature quality-card">
-    <span>😴</span>
-    <h3>Sleep Quality Tracker</h3>
-    <p>Track how well you sleep</p>
-</a>
-    </div>
-
-</div>
-
-    <main>
-
-     
-        <section id="calculator">
-
-            <h2>🛏️ Sleep Duration Calculator</h2>
-
-            <p>Calculate how many hours you slept.</p>
-
-            <label>Sleep Time:</label>
-            <input type="time" id="sleepTime">
-
-            <label>Wake-up Time:</label>
-            <input type="time" id="wakeTime">
-
-            <button onclick="calculateSleep()">
-                Calculate Sleep
-            </button>
-
-            <p id="sleepResult" class="result"></p>
-
-        </section>
-
-    
-        <section id="planner">
-
-            <h2>⏰ Bedtime Planner</h2>
-
-            <p>Find your suggested bedtime.</p>
-
-            <label>Wake-up Time:</label>
-            <input type="time" id="wakeTimePlan">
-
-            <label>Hours of Sleep:</label>
-            <input type="number" id="sleepHours"
-                   min="1" max="24" value="8">
-
-            <button onclick="planBedtime()">
-                Plan Bedtime
-            </button>
-
-            <p id="bedtimeResult" class="result"></p>
-
-        </section>
-
-        <section id="tracker">
-
-            <h2>📊 Weekly Sleep Tracker</h2>
-
-            <p>Save and manage your daily sleep records.</p>
-
-            <label>Select Date:</label>
-            <input type="date" id="sleepDate">
-
-            <label>Hours Slept:</label>
-            <input type="number" id="hoursSlept"
-                   min="0.5" max="24" step="0.5">
-
-            <button onclick="saveSleep()">
-                Add Record
-            </button>
-
-            <p id="saveResult" class="result"></p>
-
-            <h3>Your Sleep Records</h3>
-
-            <div id="sleepRecords"></div>
-
-            <h3>Your Weekly Sleep (Hours)</h3>
-
-            <label>Choose a Week:</label>
-            <input type="date" id="weekDate"
-                   onchange="showChart()">
-
-            <div id="sleepChart"></div>
-
-            <p id="averageSleep" class="result"></p>
-
-        </section>
-        <section id="quality">
-
-    <h2>😴 Sleep Quality Tracker</h2>
-
-    <p>How did you sleep last night?</p>
-
-    <label>Select Date:</label>
-    <input type="date" id="qualityDate">
-
-    <label>Sleep Quality:</label>
-    <select id="sleepQuality">
-        <option value="Good">😊 Good</option>
-        <option value="Average">😐 Average</option>
-        <option value="Poor">😫 Poor</option>
-    </select>
-
-    <button onclick="saveQuality()">
-        Save Sleep Quality
-    </button>
-
-    <p id="qualityResult" class="result"></p>
-
-    <h3>Your Sleep Quality Records</h3>
-
-    <div id="qualityRecords"></div>
-
-</section>
-
-    </main>
-
-   
-    <footer>
-        <p>🌙 SleepBuddy | Sleep Better, Study Better</p>
-    </footer>
-
-    <script src="script.js"></script>
-
-</body>
-
-
-
-</html>
-
-body {
+    <style>
+        body {
     font-family: Arial, sans-serif;
 background-color: #f5f1fa;
     margin: 0;
@@ -497,7 +296,203 @@ select {
     border-radius: 7px;
     font-size: 15px;
     background-color: white;
-}function timeToMinutes(time) {
+}
+    </style>
+</head>
+
+<body>
+
+    
+    <nav>
+        <div class="logo">
+   <img src="images/logo.png" alt="SleepBuddy Logo">
+    <h2>SleepBuddy</h2>
+</div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#calculator">Calculator</a>
+            <a href="#planner">Planner</a>
+            <a href="#tracker">Tracker</a>
+        <a href="#quality">Sleep Quality</a>
+        </div>
+    </nav>
+
+    
+     <header id="home">
+
+    <div class="home-text">
+
+        <h1>Better Sleep, Brighter Days 🌙</h1>
+
+        <h2>Welcome to SleepBuddy</h2>
+
+        <p>
+            Plan your sleep, track your sleeping hours
+            and build a healthy sleep routine.
+        </p>
+
+        <a href="#dashboard" class="start-button">
+     Get Started
+</a>
+
+    </div>
+
+    <img src="images/sleeping-girl.png"
+         alt="Sleeping girl"
+         class="sleep-image">
+
+ </header>
+
+
+ <div class="features">
+
+    <h2>Explore SleepBuddy</h2>
+
+    <div class="feature-cards" id="dashboard">
+
+        <a href="#calculator" class="feature moon-card">
+            <img src="images/moon.png" alt="moon">
+            <h3>Sleep Calculator</h3>
+            <p>Calculate your sleeping hours</p>
+        </a>
+
+        <a href="#planner" class="feature alarm-card">
+            <img src="images/alarm-clock.png" alt="Alarm">
+            <h3>Bedtime Planner</h3>
+            <p>Plan your ideal bedtime</p>
+        </a>
+
+        <a href="#tracker" class="feature tracker-card">
+              <span>📊</span>
+            <h3>Weekly Tracker</h3>
+            <p>Track your sleep progress</p>
+        </a>
+        <a href="#quality" class="feature quality-card">
+    <span>😴</span>
+    <h3>Sleep Quality Tracker</h3>
+    <p>Track how well you sleep</p>
+</a>
+    </div>
+
+</div>
+
+    <main>
+
+     
+        <section id="calculator">
+
+            <h2>🛏️ Sleep Duration Calculator</h2>
+
+               <p>Calculate how many hours you slept.</p>
+
+            <label>Sleep Time:</label>
+            <input type="time" id="sleepTime">
+
+            <label>Wake-up Time:</label>
+            <input type="time" id="wakeTime">
+
+            <button onclick="calculateSleep()">
+                Calculate Sleep
+            </button>
+
+            <p id="sleepResult" class="result"></p>
+
+        </section>
+
+    
+        <section id="planner">
+
+            <h2>⏰ Bedtime Planner</h2>
+
+            <p>Find your suggested bedtime.</p>
+
+            <label>Wake-up Time:</label>
+            <input type="time" id="wakeTimePlan">
+
+            <label>Hours of Sleep:</label>
+              <input type="number" id="sleepHours"
+                   min="1" max="24" value="8">
+
+            <button onclick="planBedtime()">
+                Plan Bedtime
+            </button>
+
+            <p id="bedtimeResult" class="result"></p>
+
+        </section>
+
+        <section id="tracker">
+
+            <h2>📊 Weekly Sleep Tracker</h2>
+
+            <p>Save and manage your daily sleep records.</p>
+
+              <label>Select Date:</label>
+            <input type="date" id="sleepDate">
+
+            <label>Hours Slept:</label>
+              <input type="number" id="hoursSlept"
+                   min="0.5" max="24" step="0.5">
+
+               <button onclick="saveSleep()">
+                Add Record
+            </button>
+
+            <p id="saveResult" class="result"></p>
+
+            <h3>Your Sleep Records</h3>
+
+            <div id="sleepRecords"></div>
+
+            <h3>Your Weekly Sleep (Hours)</h3>
+
+            <label>Choose a Week:</label>
+            <input type="date" id="weekDate"
+                   onchange="showChart()">
+
+            <div id="sleepChart"></div>
+
+            <p id="averageSleep" class="result"></p>
+
+        </section>
+        <section id="quality">
+
+    <h2>😴 Sleep Quality Tracker</h2>
+
+    <p>How did you sleep last night?</p>
+
+    <label>Select Date:</label>
+    <input type="date" id="qualityDate">
+
+    <label>Sleep Quality:</label>
+    <select id="sleepQuality">
+        <option value="Good">😊 Good</option>
+        <option value="Average">😐 Average</option>
+        <option value="Poor">😫 Poor</option>
+    </select>
+
+    <button onclick="saveQuality()">
+        Save Sleep Quality
+    </button>
+
+    <p id="qualityResult" class="result"></p>
+
+    <h3>Your Sleep Quality Records</h3>
+
+    <div id="qualityRecords"></div>
+
+</section>
+
+    </main>
+
+   
+    <footer>
+        <p>🌙 SleepBuddy | Sleep Better, Study Better</p>
+    </footer>
+
+    <script >
+        function timeToMinutes(time) {
     let parts = time.split(":");
     return Number(parts[0]) * 60 + Number(parts[1]);
 }
@@ -808,3 +803,10 @@ function saveQuality() {
     document.getElementById("qualityResult").innerText =
         "Sleep quality saved!";
 }
+    </script>
+
+</body>
+
+
+
+</html>
