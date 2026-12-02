@@ -1,0 +1,317 @@
+
+body {
+    font-family: Arial, sans-serif;
+background-color: #f5f1fa;
+    margin: 0;
+    color: #333;
+}
+
+nav {
+   background-color: #211747;
+    color: white;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+
+
+header {
+    background: linear-gradient(135deg, #211747, #5145a5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    margin: 20px;
+    border-radius: 25px;
+    gap: 30px;
+}
+
+.home-text {
+    flex: 1;
+    text-align: left;
+}
+
+header h1 {
+    color: white;
+    font-size: 40px;
+}
+
+header h2 {
+    color: #d8c8ff;
+}
+
+header p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.sleep-image {
+    width: 40%;
+    height: auto;
+    border-radius: 25px;
+}
+
+.start-button {
+    display: inline-block;
+    background-color: #c4b5fd;
+    color: #211747;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+section h2 {
+    color: #654b91;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #654b91;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #49346e;
+}
+
+
+.result {
+    color: #654b91;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.sleep-record {
+    background-color: #f1ebf8;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.sleep-record button {
+    margin-right: 8px;
+}
+
+
+
+.chart-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.chart-day {
+    width: 85px;
+}
+
+.chart-track {
+    flex: 1;
+    background-color: #e5e0ec;
+    height: 18px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.chart-bar {
+    background-color: #8062ad;
+    height: 18px;
+    border-radius: 10px;
+}
+
+.chart-hours {
+    width: 40px;
+}
+
+
+footer {
+    background-color: #654b91;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .chart-day {
+        width: 70px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+
+
+.features {
+    text-align: center;
+    padding: 25px;
+}
+
+.features h2 {
+    color: #211747;
+    font-size: 30px;
+}
+
+.feature-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.feature {
+    padding: 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #211747;
+    box-shadow: 0 4px 10px #ddd;
+    transition: 0.3s;
+}
+
+.feature img {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.feature span {
+    font-size: 65px;
+}
+
+.moon-card {
+    background-color: #e5d9fa;
+}
+
+.alarm-card {
+    background-color: #dbeaff;
+}
+
+.tracker-card {
+    background-color: #f9dced;
+}
+
+.quality-card {
+    background-color: #fff0cf;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+    .feature-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+}
+.logo h2 {
+    margin: 0;
+    color: white;
+}
+select {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .home-text {
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header img {
+        width: 180px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
